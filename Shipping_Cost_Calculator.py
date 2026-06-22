@@ -12,3 +12,4 @@ print(f"Shipping Cost: {shipping_cost} USD")
 
  # Here is a new update by <Wang-YunQi>
 
+ # Here is a new update by <Wang-YunQi -2>
